@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+/.pnpm-store
+
+# next
+/.next/
+out/
+
+# misc
+.DS_Store
+*.pem
+.env
+.env*.local
+.vercel
+
+# debug
+npm-debug.log*
+pnpm-debug.log*
+
+# typescript
+next-env.d.ts
+*.tsbuildinfo

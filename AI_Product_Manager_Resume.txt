@@ -1,0 +1,85 @@
+================================================================================
+                    ATS-OPTIMIZED RESUME — AI PRODUCT MANAGER
+                         Entry-Level / Associate | 1 Page
+================================================================================
+
+[Full Name]
+[Phone]  |  [Email]  |  [LinkedIn URL]  |  [Portfolio URL]
+
+--------------------------------------------------------------------------------
+PROFESSIONAL SUMMARY
+--------------------------------------------------------------------------------
+AI-focused product professional with 2 years of experience delivering technical solutions at the intersection of data, cloud, and machine learning. Skilled at translating business requirements into scalable AI/ML implementations and defining problem statements that drive measurable outcomes. Combines hands-on experience in model evaluation, data pipelines, and deployment with a product mindset: roadmapping, stakeholder alignment, and data-driven prioritization. Proven ability to bridge engineering and business through clear requirements, KPIs, and iterative experimentation. Portfolio demonstrates end-to-end ownership of AI projects from concept to production.
+
+--------------------------------------------------------------------------------
+CORE COMPETENCIES
+--------------------------------------------------------------------------------
+AI & Data Understanding    ML lifecycle · model evaluation · data pipelines · feature engineering · A/B testing for models
+Product Management         Roadmapping · PRDs · user stories · backlog prioritization · stakeholder alignment · agile
+Cloud & Technical          AWS / Azure · APIs · CI/CD · deployment · monitoring
+Analytics & Tools          SQL · Python · dashboards · BI tools (e.g. Tableau, Power BI) · experimentation
+Business & Strategy        KPIs · ROI · experimentation · cross-functional collaboration
+
+--------------------------------------------------------------------------------
+PROFESSIONAL EXPERIENCE
+--------------------------------------------------------------------------------
+
+[Job Title]  |  [Company Name]  |  [City, State]  |  [Month Year] – Present
+
+• Defined problem statements and success metrics for AI/ML initiatives; translated business needs into technical specs and user stories for engineering, reducing rework and aligning 3+ stakeholders on scope and timelines.
+• Owned end-to-end delivery of [e.g. internal ML-powered tool or data product]: requirements, data pipeline design, model evaluation criteria, and deployment; drove adoption across [e.g. 2 internal teams / X users], improving [e.g. process efficiency or decision speed] by [realistic % or time saved].
+• Built and maintained data pipelines and dashboards to support product and model performance monitoring; enabled data-driven iteration and reduced manual reporting time by [realistic %].
+• Collaborated with engineering and business teams to prioritize backlog, validate model outputs, and iterate based on user feedback; documented decisions and trade-offs in PRDs and release notes.
+• Identified and implemented process improvements in [e.g. model retraining / data quality / labeling], improving [e.g. model reliability or throughput] and supporting consistent delivery of AI-driven features.
+
+[Previous Job Title]  |  [Company Name]  |  [City, State]  |  [Month Year] – [Month Year]
+
+• Supported definition and delivery of data and analytics solutions; wrote clear requirements and acceptance criteria, enabling on-time delivery and alignment with business KPIs.
+• Contributed to cloud-based deployment and monitoring of [e.g. APIs or data services], ensuring reliability and supporting [e.g. X% uptime or N internal users].
+
+--------------------------------------------------------------------------------
+AI / DATA PROJECTS
+--------------------------------------------------------------------------------
+
+[Project Name]  —  [Portfolio link or “See portfolio”]
+Problem: [e.g. Manual classification / prediction gap / lack of visibility into key metrics.]
+Solution: [e.g. Built and deployed an ML model / pipeline / dashboard] using [e.g. Python, scikit-learn or similar, cloud hosting]. Defined evaluation metrics, trained and compared models, and productionized via [e.g. API or scheduled job].
+Impact: [e.g. Reduced manual effort by X%; improved decision accuracy; used by N users.]
+
+[Project Name]  —  [Portfolio link or “See portfolio”]
+Problem: [e.g. No single source of truth for performance or user behavior.]
+Solution: [e.g. Designed and built an analytics pipeline and dashboard] with [e.g. SQL, Python, BI tool], tracking [e.g. key product or model metrics].
+Impact: [e.g. Enabled weekly reviews; supported Y% improvement in a downstream metric or faster iteration.]
+
+[Project Name]  —  [Portfolio link or “See portfolio”]  (optional third)
+Problem: [One line.]
+Solution: [One line — techniques and deployment.]
+Impact: [One line — measurable outcome.]
+
+--------------------------------------------------------------------------------
+EDUCATION
+--------------------------------------------------------------------------------
+
+[Degree] in [Major]  |  [University Name]  |  [Graduation Year]
+[Relevant coursework or focus: e.g. Data Science, Computer Science, Business Analytics]
+
+--------------------------------------------------------------------------------
+CERTIFICATIONS
+--------------------------------------------------------------------------------
+
+[e.g. AWS Certified Cloud Practitioner / Microsoft Azure Fundamentals / Google Data Analytics / IBM AI Foundations / relevant Coursera or edX AI or Data certs]  |  [Issuer]  |  [Year]
+
+--------------------------------------------------------------------------------
+TOOLKIT
+--------------------------------------------------------------------------------
+
+AI/ML: Python, scikit-learn, [e.g. TensorFlow/PyTorch if applicable], model evaluation, feature engineering
+Data: SQL, pandas, ETL, dashboards
+Cloud: AWS / Azure / GCP (specify services used)
+Product: Jira, Confluence, Notion; PRDs, user stories, roadmaps
+BI: Tableau, Power BI, or equivalent
+
+================================================================================
+Replace all [bracketed] placeholders with your real details. Keep metrics and
+company names accurate. Export to PDF in a clean, single-column layout for ATS.
+================================================================================
